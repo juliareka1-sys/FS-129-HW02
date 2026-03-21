@@ -43,19 +43,19 @@ font-family: "Raleway", sans-serif;
         color: #404bbf;
 } 
 
-.header-adress {
+.header-address {
    font-style: normal;
 }
 
-.adress-link {
+.address-link {
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
 }
 
-.adress-link:hover,
-.adress-link:focus {
+.address-link:hover,
+.address-link:focus {
     color: #404bbf;
 }
 
